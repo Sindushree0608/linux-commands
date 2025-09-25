@@ -1,0 +1,17 @@
+Activity 1
+
+vboxuser@sindu:~$ 
+
+man ls-b
+DESCRIPTION:  print C-style escapes for nongraphic characters
+ls -b
+Desktop  Documents  Downloads  dsu.c  hospital.c  Music  Pictures  Public  sindu.c  snap  Templates  Videos
+REMARK: escapes non-printable characters in filenames using backslash notation, making special or invisible characters visible.
+
+man ls -c
+DESCRIPTION: show ctime and sort by name; otherwise: sort by ctime, newest first
+ls -c
+snap  hospital.c  dsu.c  sindu.c  Desktop  Documents  Downloads  Music  Pictures  Public  Templates  Videos
+REMARK: 
+
+
